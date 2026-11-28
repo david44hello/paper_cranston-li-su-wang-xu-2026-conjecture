@@ -1,0 +1,17 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "EulerFlow.thm_1_1_a",
+    "EulerFlow.thm_1_1_b",
+    "EulerFlow.thm_2_2",
+    "EulerFlow.thm_2_4"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

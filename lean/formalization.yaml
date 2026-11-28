@@ -1,0 +1,196 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The Cranston–Li–Su–Wang–Xu (2026) conjecture is true"
+  description: >-
+    Let G be a finite multigraph (loops and parallel edges allowed) in which
+    every vertex has even degree, and let A be a finite abelian group. A
+    nowhere-zero A-flow assigns a nonzero element of A to each oriented edge
+    with zero net boundary at every vertex; two flows differ by a step if
+    their difference is a nonzero constant along a directed cycle and zero on
+    all other edges. The Cranston–Li–Su–Wang–Xu (2026) conjecture
+    (Conjecture 4.1) states that for every even graph G, (a) the
+    reconfiguration graph of nowhere-zero A-flows is connected whenever
+    |A| >= 4, and (b) the reconfiguration graph of nowhere-zero integer
+    k-flows is connected for every integer k >= 4.
+
+    This formalization proves both parts of the conjecture in full
+    (Theorem 1.1(a) / Theorem 2.3 and Theorem 1.1(b) / Theorem 7.1), together
+    with the two main structural theorems behind them: Theorem 2.2 (every even
+    graph of maximum degree at most 4 is A-flow-connected for every finite
+    abelian group A) and Theorem 2.4 (for every m >= 4, any two nowhere-zero
+    Z_m-flows of an even graph are joined by steps with values in
+    {1, -1, 2, -2}, which then lift to integer k-flows). Every proved result
+    depends only on Lean's three standard axioms (propext, Classical.choice,
+    Quot.sound), with no cited axioms and no external computer checks.
+  authors:
+    - "Dave Goel"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Dave Goel"
+
+classification:
+  arxiv: ["math.CO", "cs.DM"]
+  msc2020: ["05C21", "05C45"]
+
+sources:
+  - title: "The Cranston–Li–Su–Wang–Xu (2026) conjecture is true"
+    authors:
+      - "Dave Goel"
+    id: "https://doi.org/10.5281/zenodo.24151637"
+    type: "paper"
+    location: "Zenodo v2.00 (https://doi.org/10.5281/zenodo.24151637; all versions https://doi.org/10.5281/zenodo.23601786); arXiv:2610.40863v2 (https://arxiv.org/abs/2610.40863v2); Hexagon (https://hexagonmath.org/2611.00365)"
+    relationship: "formalizes"
+    note: "Formalizes version 2.00 of the paper (15 pp., revised November 10, 2026; first version October 2026)."
+    author_endorsement: "participated"
+  - title: "The Cranston–Li–Su–Wang–Xu (2026) conjecture is true, with extensions to graphs with few vertices of odd degree"
+    authors:
+      - "Dave Goel"
+    id: "https://doi.org/10.5281/zenodo.23605839"
+    type: "paper"
+    location: "Zenodo v2.30 (https://doi.org/10.5281/zenodo.23605839; all versions https://doi.org/10.5281/zenodo.23605838)"
+    relationship: "other"
+    note: "Companion expanded version; the full library also proves 32 additional even-graph statements from the earlier expanded edition (polynomial diameter bounds, modular (p,q)-flows, and K_5 remarks), whereas the expanded version's extensions to graphs with few vertices of odd degree are not formalized."
+    author_endorsement: "participated"
+  - title: "Reconfiguration of nowhere-zero flows"
+    authors:
+      - "D. W. Cranston"
+      - "J. Li"
+      - "B. Su"
+      - "Z. Wang"
+      - "N. Xu"
+    id: "arXiv:2606.24685v1"
+    type: "paper"
+    location: "https://arxiv.org/abs/2606.24685v1"
+    relationship: "background"
+    note: "Poses Conjecture 4.1 (settled here), proves even |A| and even k (Theorems 4.2 and 4.3), |A| >= 5,251,339 (Corollary 4.5), and the triangle reduction (Observation 4.6 / Theorem 5.9(1))."
+  - title: "Nowhere-zero flow reconfiguration"
+    authors:
+      - "L. Esperet"
+      - "K. Hendrey"
+      - "A. Lagoutte"
+      - "M. Marseloo"
+      - "S. Norin"
+      - "R. Steiner"
+    id: "arXiv:2512.17342v4"
+    type: "paper"
+    location: "https://arxiv.org/abs/2512.17342v4"
+    relationship: "background"
+    note: "Introduces the flow-reconfiguration graphs F(G, A) and F(G, k) and proves integer-lift ingredients (Theorem 2.3 and Lemma 5.5, reproved directly in Lean here)."
+  - title: "Group connectivity of graphs—a nonhomogeneous analogue of nowhere-zero flow properties"
+    authors:
+      - "F. Jaeger"
+      - "N. Linial"
+      - "C. Payan"
+      - "M. Tarsi"
+    id: "https://doi.org/10.1016/0095-8956(92)90016-Q"
+    type: "paper"
+    location: "J. Combin. Theory Ser. B 56 (1992), no. 2, 165-182"
+    relationship: "background"
+    note: "Source of the A-connectivity notion discussed in Remark 5.2."
+  - title: "A contribution to the theory of chromatic polynomials"
+    authors:
+      - "W. T. Tutte"
+    id: "https://doi.org/10.4153/CJM-1954-010-9"
+    type: "paper"
+    location: "Canad. J. Math. 6 (1954), 80-91"
+    relationship: "background"
+    note: "Origin of Tutte's lifting theorem for nowhere-zero flows (proved directly via the rounding lemma in Lean)."
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Compared by lake comparator (see alignment): the paper's four distinct
+    headline theorems — Theorem 1.1(a) / Theorem 2.3 (A-flow-connectedness of
+    every even graph for every finite abelian group A with |A| >= 4),
+    Theorem 1.1(b) / Theorem 7.1 (integer k-flow-connectedness of every even
+    graph for every k >= 4), Theorem 2.2 (A-flow-connectedness of every even
+    graph of maximum degree at most 4 for every finite abelian group A), and
+    Theorem 2.4 (Z_m-flow reconfiguration of every even graph for m >= 4 using
+    only step values in {1, -1, 2, -2}). In the full library
+    (EulerFlow/Paper/Statements.lean), all 114 statements (81 covering all 26
+    numbered items and every counted claim of version 2.00 of the short paper,
+    32 additional even-graph statements from the expanded version covering
+    polynomial diameter bounds, modular (p,q)-flows, and K_5 remarks, and 1
+    retired statement retained from version 1.59) are proved from propext,
+    Classical.choice, and Quot.sound alone, with zero sorry, zero cited
+    axioms, and zero external computer checks. Not formalized: the expanded
+    version's extensions to graphs with few vertices of odd degree, and 25
+    non-claim context/history/pointer passages listed in AUDIT_NOTES.md
+    section G, including the summary of earlier results on even loopless
+    planar graphs (whose conclusion is a special case of Theorem 1.1).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+automation:
+  methods:
+    - method: "agent"
+      tool_setup: "AI agents wrote and verified the Lean 4 formalization under the author's direction."
+  notes: "The paper's Acknowledgments state: This work was done overwhelmingly by AI models and supervised by the author. The models were Anthropic's Claude and OpenAI's ChatGPT. The author takes full responsibility for the paper."
+
+fidelity:
+  divergences: >-
+    All compared theorem statements match the printed statements of version 2.00
+    with no added hypotheses. Minor formalization conventions and proof-route
+    differences documented in AUDIT_NOTES.md: (1) Graphs quantify over finite
+    vertex and edge types in universe Type, and group theorems over finite
+    abelian group types A in Type (every finite multigraph and finite abelian
+    group is isomorphic to one in Type, and isomorphism preserves all
+    flow-connectivity notions). (2) Each multigraph carries a fixed reference
+    direction per edge; sec2_ref_dir_indep proves that reversing reference
+    directions leaves all flow-connectivity properties unchanged. (3) Thirteen
+    proof steps in the short paper take alternative Lean routes to the same
+    conclusions (for example, Section 3 is proved once for general symmetric
+    value sets I = -I, Section 6 is deduced as the q = 1 case of the expanded
+    version's modular-flow argument, and the non-bridge and dipole 3-flow
+    facts are proved directly in Lean rather than citing external theorems).
+    (4) FlowConnected and KFlowConnected use Mathlib's SimpleGraph.Preconnected,
+    matching the paper's explicit convention that F(G, A) and F(G, k) count as
+    connected when they have at most one vertex (relevant for Theorem 2.2 when
+    |A| = 1; for |A| >= 4 and k >= 4 every even graph admits a nowhere-zero
+    flow along an Eulerian orientation, so Preconnected and Connected coincide).
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Google Gemini"
+  notes: >-
+    An independent Google Gemini check matched the four selected statements
+    and definitions to version 2.00 of the paper and verified the Lean proofs
+    on this release. All 114 declarations covering the paper passed a clean
+    build from empty, an axiom audit (three standard axioms only), and
+    whole-library kernel replay; the four selected registry targets passed
+    standard and paranoid lake comparator checks (all six kernels, including
+    nanoda).
+
+alignment:
+  namespace: "EulerFlow"
+  statements:
+    - source: "Theorem 1.1(a)"
+      lean: "EulerFlow.thm_1_1_a"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: "Every finite even multigraph is A-flow-connected for every finite abelian group A with |A| >= 4 (EulerFlow.thm_2_3 for Theorem 2.3 is a binder-reordered alias of this exact statement)."
+    - source: "Theorem 1.1(b)"
+      lean: "EulerFlow.thm_1_1_b"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: "Every finite even multigraph is integer k-flow-connected for every integer k >= 4 (EulerFlow.thm_8_1 for Theorem 7.1 is a binder-reordered alias of this exact statement)."
+    - source: "Theorem 2.2"
+      lean: "EulerFlow.thm_2_2"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: "Every finite even multigraph in which every vertex has degree at most 4 is A-flow-connected for every finite abelian group A."
+    - source: "Theorem 2.4"
+      lean: "EulerFlow.thm_2_4"
+      module: "RegistryChallenge"
+      status: "proved"
+      note: "For every integer m >= 4, any two nowhere-zero Z_m-flows of a finite even multigraph are joined by a chain of cycle steps with values in {1, -1, 2, -2}."
+
+acknowledgements: "Lean 4 and Mathlib (v4.35.0)."
