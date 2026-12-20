@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-20 21:07:30 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `425aa44bec848ca7ce9315595f6e5e099778be3f1e04c0304b02464e68477a26`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-20 21:07:29 UTC** (signed by DigiCert, serial `0x9CE43549E6CB8C0B45261D02041D453F`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-20 21:07 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #980983 at 2026-12-20 21:32:39 UTC** (block hash `000000000000000000000e0d921a3c6f639acc2df20fd7a735a6fa901e28f19c`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -92,8 +92,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `425aa44bec848ca7ce9315595f6e5e099778be3f1e04c0304b02464e68477a26`) at **`2026-12-20 21:07:29 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `Goel_Cranston_Li_Su_Wang_Xu_2026_conjecture_is_true_v3.pdf.tsr` certifies `Goel_Cranston_Li_Su_Wang_Xu_2026_conjecture_is_true_v3.pdf` (SHA-256 `dc0acf7238af0ab50609c27b810652c107e3501a9548eeb7c71b78afc3ce5d3d`) at **`2026-12-20 21:07:29 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `425aa44bec848ca7ce9315595f6e5e099778be3f1e04c0304b02464e68477a26`) — **Pending Bitcoin confirmation — submitted 2026-12-20 21:07 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `Goel_Cranston_Li_Su_Wang_Xu_2026_conjecture_is_true_v3.pdf.ots` certifies `Goel_Cranston_Li_Su_Wang_Xu_2026_conjecture_is_true_v3.pdf` (SHA-256 `dc0acf7238af0ab50609c27b810652c107e3501a9548eeb7c71b78afc3ce5d3d`) — **Pending Bitcoin confirmation — submitted 2026-12-20 21:07 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `425aa44bec848ca7ce9315595f6e5e099778be3f1e04c0304b02464e68477a26`) — **Confirmed in Bitcoin block #980983 at `2026-12-20 21:32:39 UTC`** (block `000000000000000000000e0d921a3c6f639acc2df20fd7a735a6fa901e28f19c`).
+- **OpenTimestamps (`.ots`):** `Goel_Cranston_Li_Su_Wang_Xu_2026_conjecture_is_true_v3.pdf.ots` certifies `Goel_Cranston_Li_Su_Wang_Xu_2026_conjecture_is_true_v3.pdf` (SHA-256 `dc0acf7238af0ab50609c27b810652c107e3501a9548eeb7c71b78afc3ce5d3d`) — **Confirmed in Bitcoin block #980983 at `2026-12-20 21:32:39 UTC`** (block `000000000000000000000e0d921a3c6f639acc2df20fd7a735a6fa901e28f19c`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25463259
