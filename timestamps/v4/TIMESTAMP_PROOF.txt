@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-23 04:09:45 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 1a37f891093a4a71651d19ebe9fc316e71301f0fdc19b7b71a2a8e7271f106a4
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-23 04:09:39 UTC (signed by DigiCert, serial 0x35F27718E6834AE619ECD4A54E5F43EF; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-23 04:09 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981274 at 2026-12-23 04:28:17 UTC (block hash 00000000000000000001b62aac61b452bda937f6c23588d9a92f26a895c3c306; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 1a37f891093a4a71651d19ebe9fc316e71301f0fdc19b7b71a2a8e7271f106a4) at 2026-12-23 04:09:39 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): Goel_Cranston_Li_Su_Wang_Xu_2026_conjecture_is_true_v4_frozen.pdf.tsr certifies Goel_Cranston_Li_Su_Wang_Xu_2026_conjecture_is_true_v4_frozen.pdf (SHA-256 700cb3bf8c14b9f362a805ca6334b0efdcd97db017a62ff284d6277c6d1ba7c5) at 2026-12-23 04:09:39 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 1a37f891093a4a71651d19ebe9fc316e71301f0fdc19b7b71a2a8e7271f106a4) — Pending Bitcoin confirmation — submitted 2026-12-23 04:09 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): Goel_Cranston_Li_Su_Wang_Xu_2026_conjecture_is_true_v4_frozen.pdf.ots certifies Goel_Cranston_Li_Su_Wang_Xu_2026_conjecture_is_true_v4_frozen.pdf (SHA-256 700cb3bf8c14b9f362a805ca6334b0efdcd97db017a62ff284d6277c6d1ba7c5) — Pending Bitcoin confirmation — submitted 2026-12-23 04:09 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 1a37f891093a4a71651d19ebe9fc316e71301f0fdc19b7b71a2a8e7271f106a4) — Confirmed in Bitcoin block #981274 at 2026-12-23 04:28:17 UTC (block 00000000000000000001b62aac61b452bda937f6c23588d9a92f26a895c3c306).
+- OpenTimestamps (.ots): Goel_Cranston_Li_Su_Wang_Xu_2026_conjecture_is_true_v4_frozen.pdf.ots certifies Goel_Cranston_Li_Su_Wang_Xu_2026_conjecture_is_true_v4_frozen.pdf (SHA-256 700cb3bf8c14b9f362a805ca6334b0efdcd97db017a62ff284d6277c6d1ba7c5) — Confirmed in Bitcoin block #981274 at 2026-12-23 04:28:17 UTC (block 00000000000000000001b62aac61b452bda937f6c23588d9a92f26a895c3c306).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
